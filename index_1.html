@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>bounds · Autonomy, within bounds</title>
+<meta name="description" content="bounds builds autonomous execution systems for operating businesses, governed by explicit policy that each owner defines.">
+<meta property="og:title" content="bounds · Autonomy, within bounds">
+<meta property="og:description" content="Autonomous execution systems for operating businesses, governed by explicit policy.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#000000">
+<meta name="facebook-domain-verification" content="qmh4cimkgblcptz3dxfbxsdw8tu6n6" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#000}
+a{color:#fff;text-decoration:none}a:hover{color:#bdbdbd}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.15}}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes scan{0%{top:0}100%{top:100%}}
+.mq{animation:mq 38s linear infinite}
+.blink{animation:blink 1.6s ease-in-out infinite}
+.rise{animation:rise .6s ease-out both}
+.scan{animation:scan 7s linear infinite}
+@media (prefers-reduced-motion:reduce){.mq,.blink,.rise,.scan{animation:none}}
+</style>
+<style>html{scroll-behavior:smooth}</style>
+</head>
+<body>
+<div style="background: #000; color: #f2f2f2; font-family: 'Inter Tight', system-ui, sans-serif; width: 100%; box-sizing: border-box; overflow: hidden">
+
+<header style="max-width: 1240px; margin: 0 auto; padding: 28px 32px; display: flex; flex-wrap: wrap; gap: 16px 40px; align-items: center; justify-content: space-between; box-sizing: border-box">
+<a href="#top" style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em; color: #fff">bounds</a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 8px 32px; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase">
+<a href="#thesis" style="color: #a3a3a3">Thesis</a>
+<a href="#system" style="color: #a3a3a3">System</a>
+<a href="#products" style="color: #a3a3a3">Products</a>
+<a href="#join" style="color: #a3a3a3">Careers</a>
+<a href="#investors" style="color: #a3a3a3">Investors</a>
+</nav>
+</header>
+
+<section id="top" style="max-width: 1240px; margin: 0 auto; padding: 96px 32px 120px; box-sizing: border-box">
+<div style="position: relative; padding: 88px clamp(24px, 6vw, 96px); border: 1px solid #1f1f1f; overflow: hidden">
+<svg aria-hidden="true" viewBox="0 0 1000 600" preserveAspectRatio="xMidYMid slice" style="position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0.55">
+<rect x="40" y="40" width="920" height="520" fill="none" stroke="#2a2a2a" stroke-dasharray="4 8"><animate attributeName="stroke-dashoffset" values="0;-120" dur="6s" repeatCount="indefinite"/></rect>
+<line stroke="#3a3a3a" stroke-width="1"><animate attributeName="x1" values="620;900;760;620" dur="19s" repeatCount="indefinite"/><animate attributeName="y1" values="120;300;520;120" dur="19s" repeatCount="indefinite"/><animate attributeName="x2" values="820;700;940;820" dur="23s" repeatCount="indefinite"/><animate attributeName="y2" values="480;80;260;480" dur="23s" repeatCount="indefinite"/></line>
+<line stroke="#3a3a3a" stroke-width="1"><animate attributeName="x1" values="820;700;940;820" dur="23s" repeatCount="indefinite"/><animate attributeName="y1" values="480;80;260;480" dur="23s" repeatCount="indefinite"/><animate attributeName="x2" values="520;880;600;520" dur="29s" repeatCount="indefinite"/><animate attributeName="y2" values="300;460;60;300" dur="29s" repeatCount="indefinite"/></line>
+<line stroke="#3a3a3a" stroke-width="1"><animate attributeName="x1" values="520;880;600;520" dur="29s" repeatCount="indefinite"/><animate attributeName="y1" values="300;460;60;300" dur="29s" repeatCount="indefinite"/><animate attributeName="x2" values="940;560;860;940" dur="17s" repeatCount="indefinite"/><animate attributeName="y2" values="140;520;340;140" dur="17s" repeatCount="indefinite"/></line>
+<circle r="4" fill="#fff"><animate attributeName="cx" values="620;900;760;620" dur="19s" repeatCount="indefinite"/><animate attributeName="cy" values="120;300;520;120" dur="19s" repeatCount="indefinite"/></circle>
+<circle r="3" fill="#fff"><animate attributeName="cx" values="820;700;940;820" dur="23s" repeatCount="indefinite"/><animate attributeName="cy" values="480;80;260;480" dur="23s" repeatCount="indefinite"/></circle>
+<circle r="3" fill="#bdbdbd"><animate attributeName="cx" values="520;880;600;520" dur="29s" repeatCount="indefinite"/><animate attributeName="cy" values="300;460;60;300" dur="29s" repeatCount="indefinite"/></circle>
+<circle r="2.5" fill="#8a8a8a"><animate attributeName="cx" values="940;560;860;940" dur="17s" repeatCount="indefinite"/><animate attributeName="cy" values="140;520;340;140" dur="17s" repeatCount="indefinite"/></circle>
+<circle r="2" fill="#6b6b6b"><animate attributeName="cx" values="700;950;640;700" dur="13s" repeatCount="indefinite"/><animate attributeName="cy" values="560;200;420;560" dur="13s" repeatCount="indefinite"/></circle>
+<circle r="2" fill="#6b6b6b"><animate attributeName="cx" values="880;600;940;880" dur="31s" repeatCount="indefinite"/><animate attributeName="cy" values="60;380;540;60" dur="31s" repeatCount="indefinite"/></circle>
+</svg>
+<div aria-hidden="true" class="scan" style="position: absolute; left: 0; right: 0; height: 1px; background: linear-gradient(90deg, transparent, #4a4a4a, transparent)"></div>
+<div aria-hidden="true" style="position: absolute; top: -1px; left: -1px; width: 28px; height: 28px; border-top: 1px solid #fff; border-left: 1px solid #fff"></div>
+<div aria-hidden="true" style="position: absolute; top: -1px; right: -1px; width: 28px; height: 28px; border-top: 1px solid #fff; border-right: 1px solid #fff"></div>
+<div aria-hidden="true" style="position: absolute; bottom: -1px; left: -1px; width: 28px; height: 28px; border-bottom: 1px solid #fff; border-left: 1px solid #fff"></div>
+<div aria-hidden="true" style="position: absolute; bottom: -1px; right: -1px; width: 28px; height: 28px; border-bottom: 1px solid #fff; border-right: 1px solid #fff"></div>
+<div style="position: relative">
+<p style="margin: 0 0 40px; display: flex; align-items: center; gap: 12px; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #8a8a8a"><span class="blink" style="width: 7px; height: 7px; background: #fff; border-radius: 50%"></span>Execution systems · constraints-first</p>
+<h1 style="margin: 0; font-size: clamp(56px, 9vw, 136px); line-height: 0.95; font-weight: 400; letter-spacing: -0.045em; color: #fff">Autonomy,<br>within bounds.</h1>
+<p style="margin: 48px 0 0; max-width: 560px; font-size: 20px; line-height: 1.5; font-weight: 300; color: #b5b5b5">We build autonomous execution systems for operating businesses, governed by explicit policy that each owner defines.</p>
+<div style="margin-top: 56px; display: flex; flex-wrap: wrap; gap: 12px">
+<a href="#join" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 28px; background: #fff; color: #000; font-size: 15px; font-weight: 500">Careers</a>
+<a href="#investors" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 28px; border: 1px solid #3a3a3a; background: #000; color: #fff; font-size: 15px; font-weight: 500">Investors</a>
+</div>
+</div>
+</div>
+</section>
+
+<div aria-hidden="true" style="border-top: 1px solid #1a1a1a; border-bottom: 1px solid #1a1a1a; padding: 22px 0; overflow: hidden; white-space: nowrap">
+<div class="mq" style="display: inline-flex; gap: 56px; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.04em; color: #6b6b6b">
+<span>recovers idle capacity</span><span style="color: #fff">●</span><span>confirms appointments</span><span style="color: #fff">●</span><span>runs retention cycles</span><span style="color: #fff">●</span><span>prevents no-shows</span><span style="color: #fff">●</span><span>drafts restock orders</span><span style="color: #fff">●</span><span>reconciles daily close</span><span style="color: #fff">●</span><span style="color: #fff">escalates spend above threshold</span><span style="color: #fff">●</span>
+<span>recovers idle capacity</span><span style="color: #fff">●</span><span>confirms appointments</span><span style="color: #fff">●</span><span>runs retention cycles</span><span style="color: #fff">●</span><span>prevents no-shows</span><span style="color: #fff">●</span><span>drafts restock orders</span><span style="color: #fff">●</span><span>reconciles daily close</span><span style="color: #fff">●</span><span style="color: #fff">escalates spend above threshold</span><span style="color: #fff">●</span>
+</div>
+</div>
+
+<section id="thesis">
+<div style="max-width: 1240px; margin: 0 auto; padding: 140px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 48px 80px">
+<p style="flex: 1 1 200px; margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #8a8a8a">01 · Thesis</p>
+<div style="flex: 999 1 560px; min-width: 0">
+<h2 style="margin: 0; font-size: clamp(36px, 5vw, 64px); line-height: 1.05; font-weight: 400; letter-spacing: -0.035em; color: #fff">From systems of record<br><span style="color: #6b6b6b">to systems of execution.</span></h2>
+<p style="margin: 48px 0 0; max-width: 640px; font-size: 19px; line-height: 1.6; font-weight: 300; color: #b5b5b5">Operational software has spent two decades capturing what happens inside a business. The next layer executes it. bounds builds that layer on a constraints-first architecture, where every action available to an autonomous system is defined, scoped and auditable before it runs.</p>
+</div>
+</div>
+</section>
+
+<section id="system" style="border-top: 1px solid #1a1a1a">
+<div style="max-width: 1240px; margin: 0 auto; padding: 140px 32px; box-sizing: border-box">
+<div style="display: flex; flex-wrap: wrap; gap: 48px 80px; margin-bottom: 88px">
+<p style="flex: 1 1 200px; margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #8a8a8a">02 · The system</p>
+<div style="flex: 999 1 560px; min-width: 0">
+<h2 style="margin: 0; font-size: clamp(36px, 5vw, 64px); line-height: 1.05; font-weight: 400; letter-spacing: -0.035em; color: #fff">Management<br><span style="color: #6b6b6b">by exception.</span></h2>
+<p style="margin: 40px 0 0; max-width: 600px; font-size: 19px; line-height: 1.6; font-weight: 300; color: #b5b5b5">A bounds system executes the routine operation of a business and escalates only the decisions its owner has reserved. Governance is defined by the business as explicit, versioned policy.</p>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 1px; background: #1f1f1f; border: 1px solid #1f1f1f">
+<div style="flex: 1 1 300px; background: #000; padding: 40px 40px 56px">
+<svg aria-hidden="true" viewBox="0 0 120 80" style="width: 120px; height: 80px; margin-bottom: 40px"><circle cx="60" cy="40" r="4" fill="#fff"/><circle cx="60" cy="40" r="10" fill="none" stroke="#fff"><animate attributeName="r" values="6;38" dur="3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" dur="3s" repeatCount="indefinite"/></circle><circle cx="60" cy="40" r="10" fill="none" stroke="#fff"><animate attributeName="r" values="6;38" dur="3s" begin="1.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" dur="3s" begin="1.5s" repeatCount="indefinite"/></circle></svg>
+<p style="margin: 0 0 12px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #6b6b6b">/01</p>
+<h3 style="margin: 0 0 16px; font-size: 28px; font-weight: 400; letter-spacing: -0.02em; color: #fff">Context model</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; font-weight: 300; color: #a3a3a3">Represents the business as structured state: clients, capacity, schedules, inventory and the rules that bind them.</p>
+</div>
+<div style="flex: 1 1 300px; background: #000; padding: 40px 40px 56px">
+<svg aria-hidden="true" viewBox="0 0 120 80" style="width: 120px; height: 80px; margin-bottom: 40px"><line x1="6" y1="40" x2="114" y2="40" stroke="#2a2a2a"/><line x1="6" y1="40" x2="114" y2="40" stroke="#fff" stroke-dasharray="24 84"><animate attributeName="stroke-dashoffset" values="24;-108" dur="1.8s" repeatCount="indefinite"/></line><circle cx="6" cy="40" r="3" fill="#6b6b6b"/><circle cx="60" cy="40" r="3" fill="#6b6b6b"/><circle cx="114" cy="40" r="3" fill="#fff"/></svg>
+<p style="margin: 0 0 12px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #6b6b6b">/02</p>
+<h3 style="margin: 0 0 16px; font-size: 28px; font-weight: 400; letter-spacing: -0.02em; color: #fff">Execution engine</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; font-weight: 300; color: #a3a3a3">Runs routine workflows end to end across the channels the business already uses.</p>
+</div>
+<div style="flex: 1 1 300px; background: #000; padding: 40px 40px 56px">
+<svg aria-hidden="true" viewBox="0 0 120 80" style="width: 120px; height: 80px; margin-bottom: 40px"><rect x="10" y="6" width="100" height="68" fill="none" stroke="#fff"/><circle r="3.5" fill="#fff"><animate attributeName="cx" values="20;100;64;30;92;20" dur="5s" repeatCount="indefinite"/><animate attributeName="cy" values="20;46;64;40;16;20" dur="5s" repeatCount="indefinite"/></circle></svg>
+<p style="margin: 0 0 12px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #6b6b6b">/03</p>
+<h3 style="margin: 0 0 16px; font-size: 28px; font-weight: 400; letter-spacing: -0.02em; color: #fff">Constraint layer</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; font-weight: 300; color: #a3a3a3">Evaluates every action against owner-defined policy before execution. Each action is executed, escalated or blocked, and logged.</p>
+</div>
+</div>
+
+<div id="live" style="margin-top: 120px; display: flex; flex-wrap: wrap; gap: 24px">
+<div style="flex: 1 1 360px; min-width: 0; border: 1px solid #262626; background: #050505">
+<div style="padding: 16px 24px; border-bottom: 1px solid #1f1f1f; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: #6b6b6b">Policy · defined by the owner</div>
+<div style="padding: 8px 24px 4px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 14px 0; border-bottom: 1px solid #1a1a1a"><span style="font-size: 15px; color: #f2f2f2">Fill idle capacity</span><span style="padding: 5px 9px; border: 1px solid #3a3a3a; color: #fff; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.06em">EXECUTE</span></div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 14px 0; border-bottom: 1px solid #1a1a1a"><span style="font-size: 15px; color: #f2f2f2">Reminders and confirmations</span><span style="padding: 5px 9px; border: 1px solid #3a3a3a; color: #fff; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.06em">EXECUTE</span></div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 14px 0; border-bottom: 1px solid #1a1a1a"><span style="font-size: 15px; color: #f2f2f2">Discounts up to 10%</span><span style="padding: 5px 9px; border: 1px solid #3a3a3a; color: #fff; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.06em">EXECUTE</span></div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 14px 0; border-bottom: 1px solid #1a1a1a"><span style="font-size: 15px; color: #f2f2f2">Discounts above 10%</span><span style="padding: 5px 9px; background: #fff; color: #000; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.06em">ESCALATE</span></div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 14px 0; border-bottom: 1px solid #1a1a1a"><span style="font-size: 15px; color: #f2f2f2">Supplier purchases</span><span style="padding: 5px 9px; background: #fff; color: #000; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.06em">ESCALATE</span></div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 14px 0"><span style="font-size: 15px; color: #f2f2f2">Refunds</span><span style="padding: 5px 9px; border: 1px dashed #6b6b6b; color: #8a8a8a; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.06em">BLOCK</span></div>
+</div>
+<p style="margin: 0; padding: 20px 24px 24px; border-top: 1px solid #1f1f1f; font-size: 14px; line-height: 1.6; font-weight: 300; color: #a3a3a3">Actions within policy are executed. Actions at a threshold are escalated for approval. Actions outside policy are blocked and routed to the owner.</p>
+</div>
+<div style="flex: 999 1 560px; min-width: 0; border: 1px solid #262626; background: #050505">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding: 16px 24px; border-bottom: 1px solid #1f1f1f; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: #6b6b6b">
+<span style="display: flex; align-items: center; gap: 10px"><span class="blink" style="width: 6px; height: 6px; background: #fff; border-radius: 50%"></span>myxo · barbershop · simulated event log</span>
+<span id="feed-count">6 events · 0 policy violations</span>
+</div>
+<div style="padding: 8px 0">
+<div id="feed"></div>
+</div>
+</div>
+</div>
+
+<div style="margin-top: 120px; display: flex; flex-wrap: wrap; gap: 24px 80px; padding-top: 48px; border-top: 1px solid #1a1a1a">
+<h3 style="flex: 1 1 320px; margin: 0; font-size: clamp(28px, 3.4vw, 40px); line-height: 1.1; font-weight: 400; letter-spacing: -0.03em; color: #fff">Shared core,<br><span style="color: #6b6b6b">vertical context.</span></h3>
+<p style="flex: 999 1 480px; min-width: 0; margin: 0; max-width: 620px; font-size: 18px; line-height: 1.6; font-weight: 300; color: #a3a3a3">Execution, policy enforcement, approvals and state persist across every system we ship. Each new vertical adds a context model on the same core.</p>
+</div>
+</div>
+</section>
+
+<section id="products" style="background: #f2f2f2; color: #000">
+<div style="max-width: 1240px; margin: 0 auto; padding: 140px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 48px 80px">
+<p style="flex: 1 1 200px; margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #555">03 · First system</p>
+<div style="flex: 999 1 560px; min-width: 0">
+<h2 style="margin: 0; font-size: clamp(64px, 10vw, 144px); line-height: 0.9; font-weight: 400; letter-spacing: -0.05em">myxo</h2>
+<p style="margin: 40px 0 0; max-width: 620px; font-size: 22px; line-height: 1.45; font-weight: 300; color: #1a1a1a">An execution system for businesses that sell time: barbershops, studios and clinics. It operates scheduling, demand and client retention, and escalates pricing, purchasing and refunds to the owner.</p>
+<div style="margin-top: 64px; border-top: 1px solid #000">
+<div style="display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; padding: 22px 0; border-bottom: 1px solid #c9c9c9"><span style="font-size: 18px">Idle capacity recovery</span><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #555">executed</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; padding: 22px 0; border-bottom: 1px solid #c9c9c9"><span style="font-size: 18px">Retention cycles</span><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #555">executed</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; padding: 22px 0; border-bottom: 1px solid #c9c9c9"><span style="font-size: 18px">No-show prevention</span><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #555">executed</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; padding: 22px 0; border-bottom: 1px solid #c9c9c9"><span style="font-size: 18px">Pricing, purchasing, refunds</span><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #555">escalated</span></div>
+</div>
+<p style="margin: 40px 0 0; display: flex; align-items: center; gap: 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: #000"><span class="blink" style="width: 7px; height: 7px; background: #000; border-radius: 50%"></span>Deployment · December 2026</p>
+</div>
+</div>
+</section>
+
+<section style="border-top: 1px solid #1a1a1a">
+<div style="max-width: 1240px; margin: 0 auto; padding: 140px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 48px 80px">
+<p style="flex: 1 1 200px; margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #8a8a8a">04 · Principles</p>
+<ol style="flex: 999 1 560px; min-width: 0; margin: 0; padding: 0; list-style: none; border-top: 1px solid #262626">
+<li style="display: flex; gap: 32px; padding: 32px 0; border-bottom: 1px solid #262626"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #6b6b6b; padding-top: 10px">01</span><span style="font-size: clamp(24px, 3vw, 36px); letter-spacing: -0.02em; font-weight: 400">Constraints are specified before capabilities.</span></li>
+<li style="display: flex; gap: 32px; padding: 32px 0; border-bottom: 1px solid #262626"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #6b6b6b; padding-top: 10px">02</span><span style="font-size: clamp(24px, 3vw, 36px); letter-spacing: -0.02em; font-weight: 400">Irreversible and high-value decisions remain with people.</span></li>
+<li style="display: flex; gap: 32px; padding: 32px 0; border-bottom: 1px solid #262626"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #6b6b6b; padding-top: 10px">03</span><span style="font-size: clamp(24px, 3vw, 36px); letter-spacing: -0.02em; font-weight: 400">Every action is logged and attributable.</span></li>
+<li style="display: flex; gap: 32px; padding: 32px 0; border-bottom: 1px solid #262626"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #6b6b6b; padding-top: 10px">04</span><span style="font-size: clamp(24px, 3vw, 36px); letter-spacing: -0.02em; font-weight: 400">Performance is measured in executed work.</span></li>
+</ol>
+</div>
+</section>
+
+<section style="border-top: 1px solid #1a1a1a">
+<div style="max-width: 1240px; margin: 0 auto; padding: 0 32px; box-sizing: border-box; display: flex; flex-wrap: wrap">
+<div id="join" style="flex: 1 1 420px; padding: 120px 48px 120px 0; box-sizing: border-box; border-right: 1px solid #1a1a1a">
+<p style="margin: 0 0 40px; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #8a8a8a">Build with us</p>
+<h2 style="margin: 0; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.1; font-weight: 400; letter-spacing: -0.03em; color: #fff">We hire engineers to build policy enforcement, execution runtimes and context models for production businesses.</h2>
+<a href="mailto:martin@boundsventures.com?subject=Careers" style="margin-top: 48px; display: inline-flex; align-items: center; min-height: 48px; padding: 0 28px; background: #fff; color: #000; font-size: 15px; font-weight: 500">Apply</a>
+<p style="margin: 20px 0 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #6b6b6b"><a href="mailto:martin@boundsventures.com" style="color: #8a8a8a">martin@boundsventures.com</a></p>
+</div>
+<div id="investors" style="flex: 1 1 420px; padding: 120px 0 120px 48px; box-sizing: border-box">
+<p style="margin: 0 0 40px; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #8a8a8a">Investors</p>
+<h2 style="margin: 0; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.1; font-weight: 400; letter-spacing: -0.03em; color: #fff">bounds is building the execution layer for operating businesses, starting with time-based services.</h2>
+<a href="mailto:martin@boundsventures.com?subject=Investors" style="margin-top: 48px; display: inline-flex; align-items: center; min-height: 48px; padding: 0 28px; border: 1px solid #3a3a3a; color: #fff; font-size: 15px; font-weight: 500">Contact</a>
+<p style="margin: 20px 0 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #6b6b6b"><a href="mailto:martin@boundsventures.com" style="color: #8a8a8a">martin@boundsventures.com</a></p>
+</div>
+</div>
+</section>
+
+<footer style="border-top: 1px solid #1a1a1a">
+<div style="max-width: 1240px; margin: 0 auto; padding: 48px 32px 56px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 16px 40px; justify-content: space-between; align-items: baseline">
+<span style="font-size: 18px; font-weight: 500; letter-spacing: -0.02em; color: #fff">bounds</span>
+<address style="font-style: normal; font-family: 'JetBrains Mono', monospace; font-size: 12px; line-height: 1.9; color: #8a8a8a; text-align: right">Bounds SpA · RUT 78.477.638-7<br>Av. Presidente Kennedy 5600, Of. 507, Vitacura, Santiago, Chile<br><a href="tel:+56988119664" style="color: #8a8a8a">+56 9 8811 9664</a> · <a href="mailto:martin@boundsventures.com" style="color: #8a8a8a">martin@boundsventures.com</a><br>© 2026 Bounds SpA</address>
+</div>
+</footer>
+
+</div>
+<script>
+(function () {
+  var events = [
+    { a: 'Idle capacity detected at 15:30', r: 'Offer routed to 4 clients past their usual visit interval', tag: 'EXECUTE' },
+    { a: '15:30 slot booked', r: 'Confirmation sent over WhatsApp', tag: 'EXECUTE' },
+    { a: 'No-show risk flagged for 17:00', r: 'Second confirmation sent', tag: 'EXECUTE' },
+    { a: 'Discount request: 30%', r: 'Exceeds policy threshold, pending owner approval', tag: 'ESCALATE' },
+    { a: 'Client inactive for 45 days', r: 'Retention message sent', tag: 'EXECUTE' },
+    { a: 'Refund request', r: 'Outside policy, routed to owner', tag: 'BLOCK' },
+    { a: 'Stock below reorder point', r: 'Restock order drafted', tag: 'EXECUTE' },
+    { a: 'Supplier purchase', r: 'Requires approval under purchasing policy', tag: 'ESCALATE' },
+    { a: 'Discount approved by owner', r: 'Applied and logged', tag: 'EXECUTE' },
+    { a: 'Daily close', r: 'Payments reconciled, summary delivered', tag: 'EXECUTE' }
+  ];
+  var tagStyles = {
+    EXECUTE: 'padding:5px 9px;border:1px solid #3a3a3a;color:#fff;font-size:11px;letter-spacing:.06em',
+    ESCALATE: 'padding:5px 9px;background:#fff;color:#000;font-size:11px;letter-spacing:.06em',
+    BLOCK: 'padding:5px 9px;border:1px dashed #6b6b6b;color:#8a8a8a;font-size:11px;letter-spacing:.06em'
+  };
+  var feed = document.getElementById('feed');
+  var count = document.getElementById('feed-count');
+  var n = 6, tick = 0;
+  function esc(t) { var d = document.createElement('div'); d.textContent = t; return d.innerHTML; }
+  function render() {
+    var html = '';
+    for (var i = 0; i < n; i++) {
+      var k = tick + i, e = events[k % events.length];
+      var mins = 9 * 60 + 2 + k * 3;
+      var hh = String(Math.floor(mins / 60) % 24).padStart(2, '0');
+      var mm = String(mins % 60).padStart(2, '0');
+      var op = 0.25 + (0.75 * (i + 1)) / n;
+      html += '<div class="' + (i === n - 1 ? 'rise' : '') + '" style="display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 20px;padding:16px 24px;opacity:' + op + ';font-family:\'JetBrains Mono\',monospace">' +
+        '<span style="font-size:12px;color:#6b6b6b;width:44px">' + hh + ':' + mm + '</span>' +
+        '<span style="flex:1 1 240px;min-width:0;font-family:\'Inter Tight\',sans-serif;font-size:16px;color:#f2f2f2">' + esc(e.a) +
+        '<span style="display:block;margin-top:4px;font-size:13px;color:#8a8a8a">' + esc(e.r) + '</span></span>' +
+        '<span style="' + tagStyles[e.tag] + '">' + e.tag + '</span></div>';
+    }
+    feed.innerHTML = html;
+    count.textContent = (tick + n) + ' events · 0 policy violations';
+  }
+  render();
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!reduce) setInterval(function () { tick++; render(); }, 2400);
+})();
+</script>
+</body>
+</html>
